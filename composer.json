@@ -1,9 +1,9 @@
 {
-    "name": "dmorenof/aplazame-sdk",
+    "name": "sdk-generator/aplazame-sdk",
     "description": "Unofficial PHP SDK for the Aplazame merchant API (checkout, orders, captures, voids, refunds, campaigns and POS checkout).",
     "type": "library",
     "license": "MIT",
-    "homepage": "https://github.com/dmorenof/aplazame-sdk",
+    "homepage": "https://github.com/sdk-generator/aplazame-sdk",
     "keywords": [
         "sdk",
         "api-client",
@@ -18,8 +18,11 @@
         }
     ],
     "require": {
-        "dmorenof/sdk-runtime": "^1.14.1",
+        "sdk-generator/sdk-runtime": "^1.15.0",
         "php": "^8.4"
+    },
+    "replace": {
+        "dmorenof/aplazame-sdk": "self.version"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.5",
