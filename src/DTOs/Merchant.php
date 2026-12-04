@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class Merchant extends \Dmorenof\SdkRuntime\DTO
+final class Merchant extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'error_url',

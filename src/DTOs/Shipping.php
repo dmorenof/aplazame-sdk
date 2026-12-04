@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class Shipping extends \Dmorenof\SdkRuntime\DTO
+final class Shipping extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'city',

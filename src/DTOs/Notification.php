@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class Notification extends \Dmorenof\SdkRuntime\DTO
+final class Notification extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: date-time

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class Currency extends \Dmorenof\SdkRuntime\DTO
+final class Currency extends \SDKGenerator\Runtime\DTO
 {
     public string $code;
     public string $name;

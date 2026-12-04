@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs\Campaign;
 
-final class Input extends \Dmorenof\SdkRuntime\DTO
+final class Input extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'interest',

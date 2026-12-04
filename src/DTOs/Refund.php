@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class Refund extends \Dmorenof\SdkRuntime\DTO
+final class Refund extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: date

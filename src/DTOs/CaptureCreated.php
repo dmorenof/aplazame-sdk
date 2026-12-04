@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class CaptureCreated extends \Dmorenof\SdkRuntime\DTO
+final class CaptureCreated extends \SDKGenerator\Runtime\DTO
 {
     public int $amount;
     /**
@@ -24,7 +24,7 @@ final class CaptureCreated extends \Dmorenof\SdkRuntime\DTO
             'created' => is_string($value) ? $this->created = $value : parent::assignMember($name, $value),
             'id' => is_string($value) ? $this->id = $value : parent::assignMember($name, $value),
             'refunded_amount' => is_int($value) ? $this->refunded_amount = $value : parent::assignMember($name, $value),
-            'refunds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->refunds = new \AplazameSDK\Collections\Capture\RefundsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \AplazameSDK\DTOs\Refund::class)) : parent::assignMember($name, $value),
+            'refunds' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->refunds = new \AplazameSDK\Collections\Capture\RefundsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \AplazameSDK\DTOs\Refund::class)) : parent::assignMember($name, $value),
             'remaining_amount' => is_int($value) ? $this->remaining_amount = $value : parent::assignMember($name, $value),
             'remaining_capture_amount' => is_int($value) ? $this->remaining_capture_amount = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

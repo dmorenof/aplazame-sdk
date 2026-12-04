@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs\Order;
 
-final class Edit extends \Dmorenof\SdkRuntime\DTO
+final class Edit extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'order',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class Product extends \Dmorenof\SdkRuntime\DTO
+final class Product extends \SDKGenerator\Runtime\DTO
 {
     public \AplazameSDK\Enums\Product\TypeEnum $type;
 

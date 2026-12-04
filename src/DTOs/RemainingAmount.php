@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class RemainingAmount extends \Dmorenof\SdkRuntime\DTO
+final class RemainingAmount extends \SDKGenerator\Runtime\DTO
 {
     public int $remaining_amount;
 

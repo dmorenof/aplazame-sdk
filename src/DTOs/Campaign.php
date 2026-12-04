@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class Campaign extends \Dmorenof\SdkRuntime\DTO
+final class Campaign extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: date-time
