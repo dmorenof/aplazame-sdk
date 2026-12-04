@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs\Customer;
 
-final class AddressDTO extends \Dmorenof\SdkRuntime\DTO
+final class AddressDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'city',

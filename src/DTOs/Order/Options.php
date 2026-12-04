@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs\Order;
 
-final class Options extends \Dmorenof\SdkRuntime\DTO
+final class Options extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: date

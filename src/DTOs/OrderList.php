@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class OrderList extends \Dmorenof\SdkRuntime\DTO
+final class OrderList extends \SDKGenerator\Runtime\DTO
 {
     public \AplazameSDK\DTOs\Cursor $cursor;
     public \AplazameSDK\DTOs\Paging $paging;

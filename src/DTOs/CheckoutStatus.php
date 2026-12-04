@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class CheckoutStatus extends \Dmorenof\SdkRuntime\DTO
+final class CheckoutStatus extends \SDKGenerator\Runtime\DTO
 {
     public \AplazameSDK\DTOs\Currency $currency;
     public string $id;

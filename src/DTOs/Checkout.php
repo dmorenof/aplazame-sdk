@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class Checkout extends \Dmorenof\SdkRuntime\DTO
+final class Checkout extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Checkout ID set by Aplazame

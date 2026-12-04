@@ -36,7 +36,7 @@ composer require sdk-generator/aplazame-sdk
 use AplazameSDK\Configuration;
 use AplazameSDK\AplazameAPISDK;
 use AplazameSDK\Orders;
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 
 $configuration = new Configuration();
 $configuration->securityCredentials = new SecurityCredentials(['privateKey' => getenv('APLAZAME_PRIVATE_KEY') ?: '']);
@@ -62,7 +62,7 @@ The same example is in [examples/quickstart.php](examples/quickstart.php). Every
 ## Handling errors
 
 ```php
-use Dmorenof\SdkRuntime\ApiException;
+use SDKGenerator\Runtime\ApiException;
 
 try {
     // ... any call from the quick start

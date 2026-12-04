@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\Responses\Orders\ByOrderId;
 
-final class ByOrderIdMapResponse extends \Dmorenof\SdkRuntime\Map
+final class ByOrderIdMapResponse extends \SDKGenerator\Runtime\Map
 {
     protected const string VALUE_TYPE = 'mixed';
     protected const bool VALUE_NULLABLE = false;

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class OfflineCheckoutRequest extends \Dmorenof\SdkRuntime\DTO
+final class OfflineCheckoutRequest extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'customer',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class Cursor extends \Dmorenof\SdkRuntime\DTO
+final class Cursor extends \SDKGenerator\Runtime\DTO
 {
     public int $after;
     public int $before;

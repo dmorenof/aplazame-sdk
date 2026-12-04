@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs\Error;
 
-final class ErrorDTO extends \Dmorenof\SdkRuntime\DTO
+final class ErrorDTO extends \SDKGenerator\Runtime\DTO
 {
     public \AplazameSDK\DTOs\Error\Error\FieldsMap $fields;
     public string $message;

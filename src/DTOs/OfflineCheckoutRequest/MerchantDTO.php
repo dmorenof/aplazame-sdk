@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs\OfflineCheckoutRequest;
 
-final class MerchantDTO extends \Dmorenof\SdkRuntime\DTO
+final class MerchantDTO extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Format: uri

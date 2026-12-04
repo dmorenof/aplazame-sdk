@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class VoidDTO extends \Dmorenof\SdkRuntime\DTO
+final class VoidDTO extends \SDKGenerator\Runtime\DTO
 {
     public int $amount;
     /**

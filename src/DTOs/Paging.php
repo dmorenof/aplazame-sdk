@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace AplazameSDK\DTOs;
 
-final class Paging extends \Dmorenof\SdkRuntime\DTO
+final class Paging extends \SDKGenerator\Runtime\DTO
 {
     public int $count;
     public ?string $next;
